@@ -8,10 +8,10 @@
     "packages/*"
   ],
   "scripts": {
-    "dev:api": "cd apps/api && npm run dev",
-    "dev:worker": "cd apps/worker && npm run dev",
-    "build": "npm run build --workspaces",
-    "start": "npm run start --workspaces",
+    "dev:api": "node init && cd apps/api && npm run dev",
+    "dev:worker": "node init && cd apps/worker && npm run dev",
+    "build": "node init && npm run build --workspaces",
+    "start": "node init && npm run start --workspaces",
     "seed": "ts-node scripts/seed.ts",
     "load-test": "ts-node scripts/load-test.ts",
     "docker:up": "cd infra && docker-compose up -d",
